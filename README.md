@@ -318,3 +318,5 @@ Start-Process E:\UDPT\Benhvien\complete\zap-report.html
 ## Giấy phép và mục đích sử dụng
 
 Dự án được phát triển phục vụ học tập và nghiên cứu. Không sử dụng AI Chatbot trong dự án để thay thế tư vấn, chẩn đoán hoặc điều trị y khoa chuyên nghiệp.
+#   Q L _ P h o n g K h a m  
+ 
